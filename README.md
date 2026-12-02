@@ -1,8 +1,7 @@
 # Python_db_EXIM_ulti
 
-<!-- .env format  -->
-
-SOURCE_DB_HOST=localhost
+## .env format
+```SOURCE_DB_HOST=localhost
 SOURCE_DB_NAME=*
 SOURCE_DB_USER=*
 SOURCE_DB_PASS=*
@@ -13,3 +12,4 @@ TARGET_DB_NAME=*
 TARGET_DB_USER=*
 TARGET_DB_PASS=*
 TARGET_DB_PORT=5432
+```
